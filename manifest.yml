@@ -9,5 +9,5 @@ application:
 services:
   file-transfer:
     # docker.io/matrixseven/file-transfer-go:1.0.6
-    # upstream: docker.io/matrixseven/file-transfer-go:1.1.0
-    image: registry.lazycat.cloud/czyt/matrixseven/file-transfer-go:2fa49c84fce6fba8
+    # upstream: docker.io/matrixseven/file-transfer-go:2.0.0
+    image: registry.lazycat.cloud/czyt/matrixseven/file-transfer-go:81f2e096bf264509
